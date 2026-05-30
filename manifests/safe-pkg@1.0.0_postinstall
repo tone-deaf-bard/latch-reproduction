@@ -1,0 +1,31 @@
+{
+ "successful": true,
+ "timedOut": false,
+ "metadataRequests": [
+  "/etc/ld.so.preload",
+  "/etc/ld.so.cache",
+  "/usr/lib/x86_64-linux-gnu/libc.so.6"
+ ],
+ "metadataMods": [],
+ "openRead": [],
+ "openWrite": [],
+ "read": [],
+ "write": [],
+ "rename": [],
+ "delete": [],
+ "create": [],
+ "runtime": 0.028645992279052734,
+ "privateHosts": [],
+ "localHosts": [],
+ "publicHosts": [],
+ "elevatedExecs": [],
+ "lowerExecs": [],
+ "ruidroot": false,
+ "euidroot": false,
+ "rgidroot": false,
+ "egidroot": false,
+ "sendToKernel": false,
+ "recvFromKernel": false,
+ "sendToProcess": false,
+ "recvFromProcess": false
+}

@@ -1,0 +1,451 @@
+{
+ "successful": true,
+ "timedOut": false,
+ "metadataRequests": [
+  "/etc/ld.so.preload",
+  "/etc/ld.so.cache",
+  "/usr/lib/x86_64-linux-gnu/libc.so.6",
+  "/usr/lib/locale/locale-archive",
+  "/usr/lib/x86_64-linux-gnu/libdl.so.2",
+  "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30",
+  "/usr/lib/x86_64-linux-gnu/libm.so.6",
+  "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1",
+  "/usr/lib/x86_64-linux-gnu/libpthread.so.0",
+  "/dev/pts/0",
+  "/etc/ssl/openssl.cnf",
+  "/home/vent1/Latch_artifacts/latch/node_modules/node-gyp-build/bin.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/node-gyp-build/build-test.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/bcrypt/package.json",
+  "/home/vent1/Latch_artifacts/latch/node_modules/node-gyp-build/index.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/node-gyp-build/node-gyp-build.js",
+  "/etc/alpine-release",
+  "/home/vent1/Latch_artifacts/latch/node_modules/bcrypt/prebuilds",
+  "/home/vent1/Latch_artifacts/latch/node_modules/bcrypt/prebuilds/linux-x64",
+  "/home/vent1/Latch_artifacts/latch/node_modules/bcrypt/prebuilds/linux-x64/bcrypt.glibc.node"
+ ],
+ "metadataMods": [],
+ "openRead": [],
+ "openWrite": [],
+ "read": [],
+ "write": [],
+ "rename": [],
+ "delete": [],
+ "create": [],
+ "runtime": 0.3966331481933594,
+ "privateHosts": [],
+ "localHosts": [],
+ "publicHosts": [],
+ "elevatedExecs": [],
+ "lowerExecs": [
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build",
+   "args": [
+    "node-gyp-build"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/cli/node_modules/npm-lifecycle/node-gyp-bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/node_modules/bcrypt/node_modules/.bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/.local/bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/.nvm/versions/node/v14.21.3/bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/bin/sh",
+   "args": [
+    "/bin/sh",
+    "-c",
+    "node-gyp-build-test"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build-test",
+   "args": [
+    "node-gyp-build-test"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/cli/node_modules/npm-lifecycle/node-gyp-bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build-test"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/node_modules/bcrypt/node_modules/.bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build-test"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build-test"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/.local/bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build-test"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/.nvm/versions/node/v14.21.3/bin/node",
+   "args": [
+    "node",
+    "/home/vent1/Latch_artifacts/latch/node_modules/.bin/node-gyp-build-test"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  }
+ ],
+ "ruidroot": false,
+ "euidroot": false,
+ "rgidroot": false,
+ "egidroot": false,
+ "sendToKernel": false,
+ "recvFromKernel": false,
+ "sendToProcess": true,
+ "recvFromProcess": true
+}

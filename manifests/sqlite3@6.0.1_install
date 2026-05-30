@@ -1,0 +1,496 @@
+{
+ "successful": true,
+ "timedOut": false,
+ "metadataRequests": [
+  "/etc/ld.so.preload",
+  "/etc/ld.so.cache",
+  "/usr/lib/x86_64-linux-gnu/libc.so.6",
+  "/usr/lib/locale/locale-archive",
+  "/usr/lib/x86_64-linux-gnu/libdl.so.2",
+  "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30",
+  "/usr/lib/x86_64-linux-gnu/libm.so.6",
+  "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1",
+  "/usr/lib/x86_64-linux-gnu/libpthread.so.0",
+  "/etc/ssl/openssl.cnf",
+  "/tmp/test3/node_modules/prebuild-install/bin.js",
+  "/tmp/test3/node_modules/napi-build-utils/index.js",
+  "/tmp/test3/node_modules/sqlite3/package.json",
+  "/tmp/test3/node_modules/prebuild-install/rc.js",
+  "/tmp/test3/node_modules/minimist/index.js",
+  "/tmp/test3/node_modules/node-abi/index.js",
+  "/tmp/test3/node_modules/semver/index.js",
+  "/tmp/test3/node_modules/semver/internal/re.js",
+  "/tmp/test3/node_modules/semver/internal/constants.js",
+  "/tmp/test3/node_modules/semver/internal/debug.js",
+  "/tmp/test3/node_modules/semver/classes/semver.js",
+  "/tmp/test3/node_modules/semver/internal/parse-options.js",
+  "/tmp/test3/node_modules/semver/internal/identifiers.js",
+  "/tmp/test3/node_modules/semver/functions/parse.js",
+  "/tmp/test3/node_modules/semver/functions/valid.js",
+  "/tmp/test3/node_modules/semver/functions/clean.js",
+  "/tmp/test3/node_modules/semver/functions/inc.js",
+  "/tmp/test3/node_modules/semver/functions/diff.js",
+  "/tmp/test3/node_modules/semver/functions/major.js",
+  "/tmp/test3/node_modules/semver/functions/minor.js",
+  "/tmp/test3/node_modules/semver/functions/patch.js",
+  "/tmp/test3/node_modules/semver/functions/prerelease.js",
+  "/tmp/test3/node_modules/semver/functions/compare.js",
+  "/tmp/test3/node_modules/semver/functions/rcompare.js",
+  "/tmp/test3/node_modules/semver/functions/compare-loose.js",
+  "/tmp/test3/node_modules/semver/functions/compare-build.js",
+  "/tmp/test3/node_modules/semver/functions/sort.js",
+  "/tmp/test3/node_modules/semver/functions/rsort.js",
+  "/tmp/test3/node_modules/semver/functions/gt.js",
+  "/tmp/test3/node_modules/semver/functions/lt.js",
+  "/tmp/test3/node_modules/semver/functions/eq.js",
+  "/tmp/test3/node_modules/semver/functions/neq.js",
+  "/tmp/test3/node_modules/semver/functions/gte.js",
+  "/tmp/test3/node_modules/semver/functions/lte.js",
+  "/tmp/test3/node_modules/semver/functions/cmp.js",
+  "/tmp/test3/node_modules/semver/functions/coerce.js",
+  "/tmp/test3/node_modules/semver/functions/truncate.js",
+  "/tmp/test3/node_modules/semver/classes/comparator.js",
+  "/tmp/test3/node_modules/semver/classes/range.js",
+  "/tmp/test3/node_modules/semver/internal/lrucache.js",
+  "/tmp/test3/node_modules/semver/functions/satisfies.js",
+  "/tmp/test3/node_modules/semver/ranges/to-comparators.js",
+  "/tmp/test3/node_modules/semver/ranges/max-satisfying.js",
+  "/tmp/test3/node_modules/semver/ranges/min-satisfying.js",
+  "/tmp/test3/node_modules/semver/ranges/min-version.js",
+  "/tmp/test3/node_modules/semver/ranges/valid.js",
+  "/tmp/test3/node_modules/semver/ranges/outside.js",
+  "/tmp/test3/node_modules/semver/ranges/gtr.js",
+  "/tmp/test3/node_modules/semver/ranges/ltr.js",
+  "/tmp/test3/node_modules/semver/ranges/intersects.js",
+  "/tmp/test3/node_modules/semver/ranges/simplify.js",
+  "/tmp/test3/node_modules/semver/ranges/subset.js",
+  "/tmp/test3/node_modules/node-abi/abi_registry.json",
+  "/usr/share/zoneinfo/Europe/Stockholm",
+  "/tmp/test3/node_modules/detect-libc/lib/detect-libc.js",
+  "/tmp/test3/node_modules/detect-libc/lib/process.js",
+  "/tmp/test3/node_modules/detect-libc/lib/filesystem.js",
+  "/tmp/test3/node_modules/detect-libc/lib/elf.js",
+  "/tmp/test3/node_modules/rc/index.js",
+  "/tmp/test3/node_modules/rc/lib/utils.js",
+  "/tmp/test3/node_modules/ini/ini.js",
+  "/tmp/test3/node_modules/strip-json-comments/index.js",
+  "/tmp/test3/node_modules/deep-extend/lib/deep-extend.js",
+  "/tmp/test3/node_modules/sqlite3",
+  "/tmp/test3/node_modules/prebuild-install/log.js",
+  "/tmp/test3/node_modules/prebuild-install/download.js",
+  "/tmp/test3/node_modules/simple-get/index.js",
+  "/tmp/test3/node_modules/simple-concat/index.js",
+  "/tmp/test3/node_modules/decompress-response/index.js",
+  "/tmp/test3/node_modules/mimic-response/index.js",
+  "/tmp/test3/node_modules/once/once.js",
+  "/tmp/test3/node_modules/wrappy/wrappy.js",
+  "/tmp/test3/node_modules/pump/index.js",
+  "/tmp/test3/node_modules/end-of-stream/index.js",
+  "/tmp/test3/node_modules/tar-fs/index.js",
+  "/tmp/test3/node_modules/tar-fs/node_modules/chownr/chownr.js",
+  "/tmp/test3/node_modules/tar-stream/index.js",
+  "/tmp/test3/node_modules/tar-stream/extract.js",
+  "/tmp/test3/node_modules/bl/bl.js",
+  "/tmp/test3/node_modules/readable-stream/readable.js",
+  "/tmp/test3/node_modules/readable-stream/lib/_stream_readable.js",
+  "/tmp/test3/node_modules/readable-stream/lib/internal/streams/stream.js",
+  "/tmp/test3/node_modules/readable-stream/lib/internal/streams/buffer_list.js",
+  "/tmp/test3/node_modules/readable-stream/lib/internal/streams/destroy.js",
+  "/tmp/test3/node_modules/readable-stream/lib/internal/streams/state.js",
+  "/tmp/test3/node_modules/readable-stream/errors.js",
+  "/tmp/test3/node_modules/inherits/inherits.js",
+  "/tmp/test3/node_modules/readable-stream/lib/_stream_writable.js",
+  "/tmp/test3/node_modules/util-deprecate/node.js",
+  "/tmp/test3/node_modules/readable-stream/lib/_stream_duplex.js",
+  "/tmp/test3/node_modules/readable-stream/lib/_stream_transform.js",
+  "/tmp/test3/node_modules/readable-stream/lib/_stream_passthrough.js",
+  "/tmp/test3/node_modules/readable-stream/lib/internal/streams/end-of-stream.js",
+  "/tmp/test3/node_modules/readable-stream/lib/internal/streams/pipeline.js",
+  "/tmp/test3/node_modules/bl/BufferList.js",
+  "/tmp/test3/node_modules/tar-stream/headers.js",
+  "/tmp/test3/node_modules/tar-stream/pack.js",
+  "/tmp/test3/node_modules/fs-constants/index.js",
+  "/tmp/test3/node_modules/mkdirp-classic/index.js",
+  "/tmp/test3/node_modules/prebuild-install/util.js",
+  "/tmp/test3/node_modules/github-from-package/index.js",
+  "/tmp/test3/node_modules/expand-template/index.js",
+  "/tmp/test3/node_modules/prebuild-install/error.js",
+  "/tmp/test3/node_modules/prebuild-install/proxy.js",
+  "/tmp/test3/node_modules/tunnel-agent/index.js",
+  "/tmp/test3/node_modules/safe-buffer/index.js",
+  "/tmp/test3/node_modules/prebuild-install/asset.js",
+  "/tmp/test3/node_modules/prebuild-install/package.json",
+  "/dev/shm/a624w517/Instances/inst_99999/node_modules/pkg/prebuilds/sqlite3-v6.0.1-napi-v6-linux-x64.tar.gz",
+  "/home/vent1/.npm",
+  "/home/vent1/.npm/_prebuilds/0b0574-sqlite3-v6.0.1-napi-v6-linux-x64.tar.gz",
+  "/tmp/test_puppeteer/node_modules/prebuild-install/bin.js",
+  "/tmp/test_puppeteer/node_modules/napi-build-utils/index.js",
+  "/tmp/test_puppeteer/node_modules/sqlite3/package.json",
+  "/tmp/test_puppeteer/node_modules/prebuild-install/rc.js",
+  "/tmp/test_puppeteer/node_modules/minimist/index.js",
+  "/tmp/test_puppeteer/node_modules/node-abi/index.js",
+  "/tmp/test_puppeteer/node_modules/semver/index.js",
+  "/tmp/test_puppeteer/node_modules/semver/internal/re.js",
+  "/tmp/test_puppeteer/node_modules/semver/internal/constants.js",
+  "/tmp/test_puppeteer/node_modules/semver/internal/debug.js",
+  "/tmp/test_puppeteer/node_modules/semver/classes/semver.js",
+  "/tmp/test_puppeteer/node_modules/semver/internal/parse-options.js",
+  "/tmp/test_puppeteer/node_modules/semver/internal/identifiers.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/parse.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/valid.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/clean.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/inc.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/diff.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/major.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/minor.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/patch.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/prerelease.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/compare.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/rcompare.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/compare-loose.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/compare-build.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/sort.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/rsort.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/gt.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/lt.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/eq.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/neq.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/gte.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/lte.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/cmp.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/coerce.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/truncate.js",
+  "/tmp/test_puppeteer/node_modules/semver/classes/comparator.js",
+  "/tmp/test_puppeteer/node_modules/semver/classes/range.js",
+  "/tmp/test_puppeteer/node_modules/semver/internal/lrucache.js",
+  "/tmp/test_puppeteer/node_modules/semver/functions/satisfies.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/to-comparators.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/max-satisfying.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/min-satisfying.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/min-version.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/valid.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/outside.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/gtr.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/ltr.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/intersects.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/simplify.js",
+  "/tmp/test_puppeteer/node_modules/semver/ranges/subset.js",
+  "/tmp/test_puppeteer/node_modules/node-abi/abi_registry.json",
+  "/tmp/test_puppeteer/node_modules/detect-libc/lib/detect-libc.js",
+  "/tmp/test_puppeteer/node_modules/detect-libc/lib/process.js",
+  "/tmp/test_puppeteer/node_modules/detect-libc/lib/filesystem.js",
+  "/tmp/test_puppeteer/node_modules/detect-libc/lib/elf.js",
+  "/tmp/test_puppeteer/node_modules/rc/index.js",
+  "/tmp/test_puppeteer/node_modules/rc/lib/utils.js",
+  "/tmp/test_puppeteer/node_modules/ini/ini.js",
+  "/tmp/test_puppeteer/node_modules/strip-json-comments/index.js",
+  "/tmp/test_puppeteer/node_modules/deep-extend/lib/deep-extend.js",
+  "/tmp/test_puppeteer/node_modules/sqlite3",
+  "/tmp/test_puppeteer/node_modules/prebuild-install/log.js",
+  "/tmp/test_puppeteer/node_modules/prebuild-install/download.js",
+  "/tmp/test_puppeteer/node_modules/simple-get/index.js",
+  "/tmp/test_puppeteer/node_modules/simple-concat/index.js",
+  "/tmp/test_puppeteer/node_modules/decompress-response/index.js",
+  "/tmp/test_puppeteer/node_modules/mimic-response/index.js",
+  "/tmp/test_puppeteer/node_modules/once/once.js",
+  "/tmp/test_puppeteer/node_modules/wrappy/wrappy.js",
+  "/tmp/test_puppeteer/node_modules/pump/index.js",
+  "/tmp/test_puppeteer/node_modules/end-of-stream/index.js",
+  "/tmp/test_puppeteer/node_modules/tar-fs/index.js",
+  "/tmp/test_puppeteer/node_modules/tar-fs/node_modules/chownr/chownr.js",
+  "/tmp/test_puppeteer/node_modules/tar-stream/index.js",
+  "/tmp/test_puppeteer/node_modules/tar-stream/extract.js",
+  "/tmp/test_puppeteer/node_modules/bl/bl.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/readable.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/_stream_readable.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/internal/streams/stream.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/internal/streams/buffer_list.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/internal/streams/destroy.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/internal/streams/state.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/errors.js",
+  "/tmp/test_puppeteer/node_modules/inherits/inherits.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/_stream_writable.js",
+  "/tmp/test_puppeteer/node_modules/util-deprecate/node.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/_stream_duplex.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/_stream_transform.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/_stream_passthrough.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/internal/streams/end-of-stream.js",
+  "/tmp/test_puppeteer/node_modules/readable-stream/lib/internal/streams/pipeline.js",
+  "/tmp/test_puppeteer/node_modules/bl/BufferList.js",
+  "/tmp/test_puppeteer/node_modules/tar-stream/headers.js",
+  "/tmp/test_puppeteer/node_modules/tar-stream/pack.js",
+  "/tmp/test_puppeteer/node_modules/fs-constants/index.js",
+  "/tmp/test_puppeteer/node_modules/mkdirp-classic/index.js",
+  "/tmp/test_puppeteer/node_modules/prebuild-install/util.js",
+  "/tmp/test_puppeteer/node_modules/github-from-package/index.js",
+  "/tmp/test_puppeteer/node_modules/expand-template/index.js",
+  "/tmp/test_puppeteer/node_modules/prebuild-install/error.js",
+  "/tmp/test_puppeteer/node_modules/prebuild-install/proxy.js",
+  "/tmp/test_puppeteer/node_modules/tunnel-agent/index.js",
+  "/tmp/test_puppeteer/node_modules/safe-buffer/index.js",
+  "/tmp/test_puppeteer/node_modules/prebuild-install/asset.js",
+  "/tmp/test_puppeteer/node_modules/prebuild-install/package.json",
+  "/dev/shm/a624w517/Instances/inst_99999/node_modules/pkg/package.json"
+ ],
+ "metadataMods": [
+  "/tmp/test3/node_modules/sqlite3/build/Release/node_sqlite3.node",
+  "/tmp/test_puppeteer/node_modules/sqlite3/build/Release/node_sqlite3.node"
+ ],
+ "openRead": [],
+ "openWrite": [],
+ "read": [],
+ "write": [],
+ "rename": [],
+ "delete": [],
+ "create": [
+  "/tmp/test3/node_modules/sqlite3/build/Release",
+  "/tmp/test3/node_modules/sqlite3/build",
+  "/tmp/test_puppeteer/node_modules/sqlite3/build/Release",
+  "/tmp/test_puppeteer/node_modules/sqlite3/build"
+ ],
+ "runtime": 329950.6249489784,
+ "privateHosts": [],
+ "localHosts": [],
+ "publicHosts": [],
+ "elevatedExecs": [],
+ "lowerExecs": [
+  {
+   "cmd": "/tmp/test3/node_modules/.bin/prebuild-install",
+   "args": [
+    "prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/cli/node_modules/npm-lifecycle/node-gyp-bin/node",
+   "args": [
+    "node",
+    "/tmp/test3/node_modules/.bin/prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/tmp/test3/node_modules/sqlite3/node_modules/.bin/node",
+   "args": [
+    "node",
+    "/tmp/test3/node_modules/.bin/prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/tmp/test3/node_modules/.bin/node",
+   "args": [
+    "node",
+    "/tmp/test3/node_modules/.bin/prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/.nvm/versions/node/v14.21.3/bin/node",
+   "args": [
+    "node",
+    "/tmp/test3/node_modules/.bin/prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/straces/sqlite3@6.0.1/sqlite3@6.0.1_install",
+   "args": [
+    "/home/vent1/Latch_artifacts/latch/straces/sqlite3@6.0.1/sqlite3@6.0.1_install"
+   ],
+   "success": true
+  },
+  {
+   "cmd": "/tmp/test_puppeteer/node_modules/.bin/prebuild-install",
+   "args": [
+    "prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "success": true
+  },
+  {
+   "cmd": "/home/vent1/Latch_artifacts/latch/cli/node_modules/npm-lifecycle/node-gyp-bin/node",
+   "args": [
+    "node",
+    "/tmp/test_puppeteer/node_modules/.bin/prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "success": false
+  },
+  {
+   "cmd": "/tmp/test_puppeteer/node_modules/sqlite3/node_modules/.bin/node",
+   "args": [
+    "node",
+    "/tmp/test_puppeteer/node_modules/.bin/prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "success": false
+  },
+  {
+   "cmd": "/tmp/test_puppeteer/node_modules/.bin/node",
+   "args": [
+    "node",
+    "/tmp/test_puppeteer/node_modules/.bin/prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/.local/bin/node",
+   "args": [
+    "node",
+    "/tmp/test_puppeteer/node_modules/.bin/prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "success": false
+  },
+  {
+   "cmd": "/home/vent1/.nvm/versions/node/v14.21.3/bin/node",
+   "args": [
+    "node",
+    "/tmp/test_puppeteer/node_modules/.bin/prebuild-install",
+    "-r",
+    "napi"
+   ],
+   "success": true
+  }
+ ],
+ "ruidroot": false,
+ "euidroot": false,
+ "rgidroot": false,
+ "egidroot": false,
+ "sendToKernel": false,
+ "recvFromKernel": false,
+ "sendToProcess": false,
+ "recvFromProcess": false
+}

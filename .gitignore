@@ -1,0 +1,16 @@
+# strace logs (very large)
+straces/
+
+# compiled node modules
+node_modules/
+cli/node_modules/
+parser/b3/node_modules/
+policy/node_modules/
+analyzer/node_modules/
+singularity/node_modules/
+
+# temp files
+instances/
+stats/
+vectors
+*.log

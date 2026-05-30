@@ -1,0 +1,225 @@
+{
+ "successful": true,
+ "timedOut": false,
+ "metadataRequests": [
+  "/etc/ld.so.preload",
+  "/etc/ld.so.cache",
+  "/usr/lib/x86_64-linux-gnu/libc.so.6",
+  "/usr/lib/x86_64-linux-gnu/libdl.so.2",
+  "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30",
+  "/usr/lib/x86_64-linux-gnu/libm.so.6",
+  "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1",
+  "/usr/lib/x86_64-linux-gnu/libpthread.so.0",
+  "/etc/ssl/openssl.cnf",
+  "/home/vent1/Latch_artifacts/latch/node_modules/sharp/install/check.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/sharp/lib/libvips.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/coerce.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/classes/semver.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/internal/debug.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/internal/constants.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/internal/re.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/internal/parse-options.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/internal/identifiers.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/parse.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/gte.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/compare.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/satisfies.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/classes/range.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/internal/lrucache.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/classes/comparator.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/cmp.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/eq.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/neq.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/gt.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/lt.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/semver/functions/lte.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/detect-libc/lib/detect-libc.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/detect-libc/lib/process.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/detect-libc/lib/filesystem.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/detect-libc/lib/elf.js",
+  "/home/vent1/Latch_artifacts/latch/node_modules/sharp/package.json",
+  "/usr/lib/x86_64-linux-gnu/libglib-2.0.so.0.7200.4",
+  "/usr/lib/x86_64-linux-gnu/libpcre.so.3.13.3"
+ ],
+ "metadataMods": [],
+ "openRead": [],
+ "openWrite": [],
+ "read": [],
+ "write": [],
+ "rename": [],
+ "delete": [],
+ "create": [],
+ "runtime": 0.440507173538208,
+ "privateHosts": [],
+ "localHosts": [],
+ "publicHosts": [],
+ "elevatedExecs": [],
+ "lowerExecs": [
+  {
+   "cmd": "/home/vent1/.nvm/versions/node/v14.21.3/bin/node",
+   "args": [
+    "node",
+    "install/check.js"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/bin/sh",
+   "args": [
+    "/bin/sh",
+    "-c",
+    "which brew >/dev/null 2>&1 && brew environment --plain | grep PKG_CONFIG_LIBDIR | cut -d\" \" -f2"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/usr/bin/which",
+   "args": [
+    "which",
+    "brew"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/bin/sh",
+   "args": [
+    "/bin/sh",
+    "-c",
+    "pkg-config --modversion vips-cpp"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  },
+  {
+   "cmd": "/usr/bin/pkg-config",
+   "args": [
+    "pkg-config",
+    "--modversion",
+    "vips-cpp"
+   ],
+   "fds": {
+    "stdin": {
+     "fd": 0,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": true,
+     "write": false
+    },
+    "stdout": {
+     "fd": 1,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    },
+    "stderr": {
+     "fd": 2,
+     "type": "dev",
+     "path": "/dev/pts/0",
+     "read": false,
+     "write": true
+    }
+   },
+   "success": true
+  }
+ ],
+ "ruidroot": false,
+ "euidroot": false,
+ "rgidroot": false,
+ "egidroot": false,
+ "sendToKernel": false,
+ "recvFromKernel": false,
+ "sendToProcess": true,
+ "recvFromProcess": true
+}
