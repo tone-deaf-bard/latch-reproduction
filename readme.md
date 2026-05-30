@@ -1,124 +1,63 @@
-# Latch
+# Latch Reproduction
 
-This readme file explains the purpose and contents of each file in this directory.
+Reproduction of **"Wolf at the Door: Preventing Install-Time Attacks in npm with Latch"** (ASIA CCS '22).
 
-## Analyzer
+---
 
-This folder contains files used to analyze parsed strace output and generate a manifest.
+## Setup
 
-### analyzer.js
+```bash
+# Node.js 14 required (via nvm)
+nvm install 14 && nvm use 14
 
-This file contains a class that takes a package name and analyzes strace files generated from the install script of the package.
+cd latch/
+mkdir -p straces manifests instances stats && touch vectors
 
-### fdTable.js
+cd parser/b3 && npm install && cd ../..
+cd policy && npm init -y && npm install glob@7 pegjs && cd ..
+cd analyzer && npm init -y && npm install glob@7 n-readlines@1 && cd ..
+```
 
-This file helps the analyzer keep track of file descriptors for a process.
+---
 
-### OSstate.js
+## Workflow (sqlite3 example)
 
-This file helps the analyzer keep a small OS state abstraction during the analysis process. It keeps track of things like process heirarchy, fd tables, and ipc messages.
+**Step 1 — Install package and capture strace logs**
+```bash
+node cli/bin/npm-cli.js install sqlite3 --prefix /tmp/test_sqlite3
+ls straces/sqlite3@6.0.1/   # verify strace files generated
+```
 
-### syscallAnalyzer.js
+**Step 2 — Generate manifest**
+```bash
+./generate_manifest.sh sqlite3@6.0.1
+# Output: OK - Manifest generated: [ 'sqlite3@6.0.1_install' ]
+```
 
-This file contains function handlers for each relevant system call to generate manifest attributes depending on their arguments.
+**Step 3 — Check policy**
+```bash
+./check_policy.sh sqlite3@6.0.1
+```
 
-### trace.js
+Expected result:
+```
+--- Developer policy ---
+  ERROR - Rule Failed: <allMetadataMods> == {}
+  ERROR - Rule Failed: <allFilesCreated> == {}
+Result: BLOCKED
 
-This file keeps track of all manifest attributes generated during analysis.
+--- Maintainer policy ---
+Result: PASSED
+```
 
-## AppArmor
+sqlite3 is blocked by the developer policy because its install script
+compiles native C++ bindings, creating files and modifying metadata.
+The maintainer policy passes it since no malicious behavior is detected.
 
-This folder contains files related to our AppArmor implementation of live enforcement
+---
 
-### developer.txt
 
-This file contains the developer policy translated into an AppArmor policy
+## Reference
 
-## CLI
-
-This folder contains a fork of the npm cli source. This cli can be started by running "node ./cli/bin/npm-cli.js [args]".
-There is only one file in this that is modified:
-
-- ./cli/node_modules/npm-lifecycle/index.js
-  This file contains the code that runs all package scripts. It is modified to intercept package scripts and run the latch analysis around the script.
-  The createExec function in this file contains this code.
-
-## Parser
-
-For this project an exisiting js strace parser was extended (https://github.com/dannykopping/b3). The only important file in this folder is ./b3/grammar.pegjs which contains the grammar for the strace language.
-
-## Policy
-
-This folder contains the files for the simple policy language used to process manifests.
-
-### analyzeManifestList.js
-
-This file is a single job for a parallel batch job to analyze all manifests against a policy. A batch job is not really necessary with only 400k packages because all could be analyzed on my local machine in a few hours.
-
-### maintainer.json
-
-This file contains the policy declaration for the maintainer policy.
-
-### policy.pegjs
-
-This file contains the grammar for the policy language.
-
-### policyParser.js
-
-This file is used to analyze manifests against a policy. It has functions to analyze a single manifest or a list.
-
-### startAnalyzeManifests.js
-
-This is the entry point for the batch job to analyze all manifests on the cluster.
-
-### developer.json
-
-This file contains a policy declaration for the developer policy.
-
-## Singularity
-
-This folder contains the files used to generate and execute package scripts in a singularity container on the cluster.
-
-### buildContainer.sh
-
-This script is used to build the singularity container.
-
-### container.def
-
-This is the singularity container definition file. It specifies what happens when the container gets built. Change the ./start.js script in this file to containerScriptSingle.js to analyze a package name or to containerScriptMulti.js to analyze a list of packages in a file.
-
-### container.sif
-
-This is the singularity container file that gets built from the buildContainer.sh script.
-
-### containerScriptSingle.js
-
-This is the script run in the singularity container when "singularity run" is run on the container. This script analyzes one package.
-
-### containerScriptMulti.js
-
-This is the script run in the singularity container when "singularity run" is run on the container. This script analyzes each package in a file containing multiple package names.
-
-### containerWorker.js
-
-This is the script that is called to run the singularity containers to analyze packages. It is called from the startContainer.js script.
-
-### getPkgVerList.js
-
-This script gets all packages from a directory of packages. The package directory structure contains a folder for each package and each package folder contains many version tgz files.
-
-### package.json
-
-This is the "blank" package.json file used to make some more package install scripts succeed.
-
-### start.js
-
-This script starts the batch job to analyze all package install scripts.
-
-### startContainer.js
-
-This script gets called to analyzed a portion of all package install scripts.
-
-## manifests, instances, straces
-
-These folders are used to store files generated during analysis.
+> Wyss et al. *Wolf at the Door: Preventing Install-Time Attacks in npm with Latch.* ASIA CCS '22.
+> Artifacts: https://osf.io/pa8c2/?view_only=6083cfbdf7314b958172178ac05996b5
